@@ -1,9 +1,3415 @@
 {
-  "type": "FeatureCollection",
-  "features": [
-    {"type":"Feature","id":"node/13401840142","properties":{"stop_id":"node/13401840142","name":"O-day'min Park Public Washroom","tier":3,"category":"park","access":"public","confidence":"verified","coord_type":"entrance","opening_hours":"08:00-21:00","wheelchair":"yes","caveat":null,"source":"osm","labels":{"short":"O-day'min Park washroom","badge":"T3 · Park · Public","voice":"O-day'min Park washroom, open 8 AM to 9 PM."}},"geometry":{"type":"Point","coordinates":[-113.5054077,53.5419698]}},
-    {"type":"Feature","id":"node/13670436088","properties":{"stop_id":"node/13670436088","name":"Beaver Hills House Park Public Washroom","tier":3,"category":"park","access":"public","confidence":"verified","coord_type":"entrance","opening_hours":"Mo-Su 09:00-21:00","wheelchair":"yes","caveat":null,"source":"osm","labels":{"short":"Beaver Hills House Park washroom","badge":"T3 · Park · Public","voice":"Beaver Hills House Park washroom, open 9 AM to 9 PM."}},"geometry":{"type":"Point","coordinates":[-113.5002351,53.5414226]}},
-    {"type":"Feature","id":"way/322922910","properties":{"stop_id":"way/322922910","name":"Public washroom (10260 Whyte Ave NW)","tier":3,"category":"street_public","access":"public","confidence":"osm_fallback","coord_type":"building_center","opening_hours":null,"wheelchair":"yes","caveat":"hours unverified","source":"osm","labels":{"short":"Whyte Ave washroom","badge":"T3 · Street · Public","voice":"Whyte Ave washroom, hours unverified."}},"geometry":{"type":"Point","coordinates":[-113.4946785,53.5183349]}},
-    {"type":"Feature","id":"node/247680361","properties":{"stop_id":"node/247680361","name":"Castle Downs Transit Centre","tier":2,"category":"transit","access":"public","confidence":"osm_fallback","coord_type":"entrance","opening_hours":null,"wheelchair":"yes","caveat":"hours unverified","source":"osm","labels":{"short":"Castle Downs Transit Centre","badge":"T2 · Transit · Public","voice":"Castle Downs Transit Centre, hours unverified."}},"geometry":{"type":"Point","coordinates":[-113.5165095,53.6165707]}}
-  ]
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "way/126176090",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5864341,
+     53.5003428
+    ]
+   },
+   "properties": {
+    "stop_id": "way/126176090",
+    "name": "Columbia House",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/126176110",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5824598,
+     53.5002963
+    ]
+   },
+   "properties": {
+    "stop_id": "way/126176110",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/159072432",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5403283,
+     53.5390699
+    ]
+   },
+   "properties": {
+    "stop_id": "way/159072432",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "no",
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/161924860",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4061565,
+     53.5566906
+    ]
+   },
+   "properties": {
+    "stop_id": "way/161924860",
+    "name": "Goldbar Pavillion",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/247680361",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5165095,
+     53.6165707
+    ]
+   },
+   "properties": {
+    "stop_id": "node/247680361",
+    "name": "Castle Downs Transit Centre",
+    "category": "transit",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "osm_fallback",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/303414567",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4584766,
+     53.562938
+    ]
+   },
+   "properties": {
+    "stop_id": "way/303414567",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/322297576",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5580191,
+     53.5042684
+    ]
+   },
+   "properties": {
+    "stop_id": "way/322297576",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/322297915",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5506275,
+     53.5098936
+    ]
+   },
+   "properties": {
+    "stop_id": "way/322297915",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/322878099",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5367092,
+     53.5337154
+    ]
+   },
+   "properties": {
+    "stop_id": "way/322878099",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/322922910",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4946785,
+     53.5183349
+    ]
+   },
+   "properties": {
+    "stop_id": "way/322922910",
+    "name": "Public washroom (10260 Whyte Ave NW)",
+    "category": "street_public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "building_center",
+    "confidence": "osm_fallback",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/322965984",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4970949,
+     53.5243689
+    ]
+   },
+   "properties": {
+    "stop_id": "way/322965984",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/322966142",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5097569,
+     53.5293216
+    ]
+   },
+   "properties": {
+    "stop_id": "way/322966142",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/324803234",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4704903,
+     53.5504855
+    ]
+   },
+   "properties": {
+    "stop_id": "way/324803234",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "wheelchair": "no",
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/325073637",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4219717,
+     53.5613185
+    ]
+   },
+   "properties": {
+    "stop_id": "way/325073637",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/325092625",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.3829324,
+     53.5592721
+    ]
+   },
+   "properties": {
+    "stop_id": "way/325092625",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/326410930",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4526793,
+     53.565837
+    ]
+   },
+   "properties": {
+    "stop_id": "way/326410930",
+    "name": "The Old Mill",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/456935986",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4830312,
+     53.5408374
+    ]
+   },
+   "properties": {
+    "stop_id": "way/456935986",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/540261753",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5553443,
+     53.5120256
+    ]
+   },
+   "properties": {
+    "stop_id": "way/540261753",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/554747507",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6271409,
+     53.5065503
+    ]
+   },
+   "properties": {
+    "stop_id": "way/554747507",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/976462175",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4927764,
+     53.4863656
+    ]
+   },
+   "properties": {
+    "stop_id": "node/976462175",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1053261218",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5062474,
+     53.5620074
+    ]
+   },
+   "properties": {
+    "stop_id": "node/1053261218",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1063780703",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5476264,
+     53.5153096
+    ]
+   },
+   "properties": {
+    "stop_id": "way/1063780703",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "limited",
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1167863301",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5015419,
+     53.5693534
+    ]
+   },
+   "properties": {
+    "stop_id": "way/1167863301",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1167863302",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5014332,
+     53.5694019
+    ]
+   },
+   "properties": {
+    "stop_id": "way/1167863302",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1211923090",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.3743585,
+     53.5800305
+    ]
+   },
+   "properties": {
+    "stop_id": "way/1211923090",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1811472467",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.506911,
+     53.5273034
+    ]
+   },
+   "properties": {
+    "stop_id": "node/1811472467",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2029398908",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5496633,
+     53.5281427
+    ]
+   },
+   "properties": {
+    "stop_id": "node/2029398908",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2305292579",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5439936,
+     53.5273175
+    ]
+   },
+   "properties": {
+    "stop_id": "node/2305292579",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2305292581",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.544892,
+     53.5246323
+    ]
+   },
+   "properties": {
+    "stop_id": "node/2305292581",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2305292584",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5544139,
+     53.529862
+    ]
+   },
+   "properties": {
+    "stop_id": "node/2305292584",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2479401390",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5806035,
+     53.5014486
+    ]
+   },
+   "properties": {
+    "stop_id": "node/2479401390",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3290657939",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5505594,
+     53.5099381
+    ]
+   },
+   "properties": {
+    "stop_id": "node/3290657939",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3646626036",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6436232,
+     53.4400876
+    ]
+   },
+   "properties": {
+    "stop_id": "node/3646626036",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5173231445",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5536491,
+     53.5107098
+    ]
+   },
+   "properties": {
+    "stop_id": "node/5173231445",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5572306740",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5534616,
+     53.5112545
+    ]
+   },
+   "properties": {
+    "stop_id": "node/5572306740",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5572324558",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5589111,
+     53.5085178
+    ]
+   },
+   "properties": {
+    "stop_id": "node/5572324558",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5580883948",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5830722,
+     53.5014332
+    ]
+   },
+   "properties": {
+    "stop_id": "node/5580883948",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5580883949",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5826485,
+     53.5012657
+    ]
+   },
+   "properties": {
+    "stop_id": "node/5580883949",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5581377650",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.580965,
+     53.5024513
+    ]
+   },
+   "properties": {
+    "stop_id": "node/5581377650",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5581377651",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.581654,
+     53.5024271
+    ]
+   },
+   "properties": {
+    "stop_id": "node/5581377651",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5581377672",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.573312,
+     53.502955
+    ]
+   },
+   "properties": {
+    "stop_id": "node/5581377672",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "no",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5581377673",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5758385,
+     53.5039963
+    ]
+   },
+   "properties": {
+    "stop_id": "node/5581377673",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5885319484",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4240442,
+     53.4846991
+    ]
+   },
+   "properties": {
+    "stop_id": "node/5885319484",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6313712376",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5230723,
+     53.5341831
+    ]
+   },
+   "properties": {
+    "stop_id": "node/6313712376",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6389627263",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5546297,
+     53.5122721
+    ]
+   },
+   "properties": {
+    "stop_id": "node/6389627263",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7013000890",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6216792,
+     53.5219393
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7013000890",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322424",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5215334,
+     53.5282917
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322424",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322425",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5218822,
+     53.5277532
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322425",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322426",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5218872,
+     53.5277139
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322426",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322427",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5218909,
+     53.5276848
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322427",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322428",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.524396,
+     53.5276901
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322428",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322429",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5224874,
+     53.5267483
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322429",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322430",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5266877,
+     53.5274565
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322430",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322431",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5266799,
+     53.5265928
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322431",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322432",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5293724,
+     53.5279911
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322432",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322433",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5302897,
+     53.5251921
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322433",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322434",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5284198,
+     53.5252259
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322434",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322435",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5272389,
+     53.5253343
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322435",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322436",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.527201,
+     53.5252978
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322436",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322438",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5248718,
+     53.5258932
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322438",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322439",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.52462,
+     53.5257988
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322439",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322441",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5270786,
+     53.5246016
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322441",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322442",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5265944,
+     53.5241015
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322442",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322443",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5264438,
+     53.5240329
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322443",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322444",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5227163,
+     53.5232174
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322444",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322445",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5223353,
+     53.5234677
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322445",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322446",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5216025,
+     53.5239813
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322446",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322447",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5215889,
+     53.5239412
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322447",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322448",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5283817,
+     53.521968
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322448",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322449",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5262739,
+     53.5220182
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322449",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322450",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5272095,
+     53.5203991
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322450",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322451",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5266167,
+     53.5204484
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322451",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322452",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5271705,
+     53.5198177
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322452",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322453",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5266743,
+     53.5198022
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322453",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7785322454",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.519732,
+     53.5193602
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7785322454",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7820866024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.458955,
+     53.541246
+    ]
+   },
+   "properties": {
+    "stop_id": "node/7820866024",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8839859306",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6221491,
+     53.5217339
+    ]
+   },
+   "properties": {
+    "stop_id": "node/8839859306",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8839859308",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6221442,
+     53.5217772
+    ]
+   },
+   "properties": {
+    "stop_id": "node/8839859308",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8839859309",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6216758,
+     53.5219736
+    ]
+   },
+   "properties": {
+    "stop_id": "node/8839859309",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9206404910",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6255664,
+     53.523664
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9206404910",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9206404916",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6256821,
+     53.5236654
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9206404916",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9722700280",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5065151,
+     53.5628812
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9722700280",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9780804745",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5598178,
+     53.502553
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9780804745",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9784329741",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6082566,
+     53.4804077
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9784329741",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9988952295",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.395249,
+     53.5549896
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9988952295",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9988959285",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.3870937,
+     53.5559887
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9988959285",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9988959286",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.3889766,
+     53.5542049
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9988959286",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10026016028",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5204643,
+     53.5260978
+    ]
+   },
+   "properties": {
+    "stop_id": "node/10026016028",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10091320242",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4898223,
+     53.5998654
+    ]
+   },
+   "properties": {
+    "stop_id": "node/10091320242",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10091320323",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5045423,
+     53.5360873
+    ]
+   },
+   "properties": {
+    "stop_id": "node/10091320323",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10139008192",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4649301,
+     53.5496946
+    ]
+   },
+   "properties": {
+    "stop_id": "node/10139008192",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11241345946",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4524916,
+     53.5633999
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11241345946",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11242136258",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5015608,
+     53.5931384
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11242136258",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11242136259",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5011052,
+     53.5931826
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11242136259",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11242136260",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5011155,
+     53.5931642
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11242136260",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11282512675",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4339125,
+     53.5679998
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11282512675",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11435470055",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4475864,
+     53.6018798
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11435470055",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11435470120",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4460263,
+     53.601881
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11435470120",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11435470160",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4458541,
+     53.6025448
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11435470160",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11529946887",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5257905,
+     53.5470048
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11529946887",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11586305836",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4717181,
+     53.5358686
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11586305836",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11691681128",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4708474,
+     53.5600951
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11691681128",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11737473766",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6256245,
+     53.5235229
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11737473766",
+    "name": "Wheelchair Restroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11737473767",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6256213,
+     53.5235466
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11737473767",
+    "name": "Family Restoom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11796135250",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4333297,
+     53.566785
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11796135250",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12700741892",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5167546,
+     53.4854506
+    ]
+   },
+   "properties": {
+    "stop_id": "node/12700741892",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12998243568",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.505491,
+     53.5358196
+    ]
+   },
+   "properties": {
+    "stop_id": "node/12998243568",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13271081993",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4113293,
+     53.6018776
+    ]
+   },
+   "properties": {
+    "stop_id": "node/13271081993",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "limited",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13271081994",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4111014,
+     53.6020099
+    ]
+   },
+   "properties": {
+    "stop_id": "node/13271081994",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "limited",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13281500972",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4582765,
+     53.5707982
+    ]
+   },
+   "properties": {
+    "stop_id": "node/13281500972",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13295731239",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5288808,
+     53.5030206
+    ]
+   },
+   "properties": {
+    "stop_id": "node/13295731239",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13401840142",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5054077,
+     53.5419698
+    ]
+   },
+   "properties": {
+    "stop_id": "node/13401840142",
+    "name": "O-day'min Park Public Washroom",
+    "category": "park",
+    "access": "public",
+    "opening_hours": "08:00-21:00",
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "verified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13670436088",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5002351,
+     53.5414226
+    ]
+   },
+   "properties": {
+    "stop_id": "node/13670436088",
+    "name": "Beaver Hills House Park Public Washroom",
+    "category": "park",
+    "access": "public",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "verified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13829499886",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.3906722,
+     53.5716256
+    ]
+   },
+   "properties": {
+    "stop_id": "node/13829499886",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14005359537",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4841075,
+     53.5705233
+    ]
+   },
+   "properties": {
+    "stop_id": "node/14005359537",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": "08:00-20:30",
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14052184660",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.492938,
+     53.5440586
+    ]
+   },
+   "properties": {
+    "stop_id": "node/14052184660",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14075189273",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4254756,
+     53.5464087
+    ]
+   },
+   "properties": {
+    "stop_id": "node/14075189273",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "no",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14110988562",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4952107,
+     53.5435025
+    ]
+   },
+   "properties": {
+    "stop_id": "node/14110988562",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14209932068",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4567743,
+     53.5684566
+    ]
+   },
+   "properties": {
+    "stop_id": "node/14209932068",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14209932071",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4572279,
+     53.5684156
+    ]
+   },
+   "properties": {
+    "stop_id": "node/14209932071",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14304587682",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5205009,
+     53.5272978
+    ]
+   },
+   "properties": {
+    "stop_id": "node/14304587682",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14304587683",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5205046,
+     53.527366
+    ]
+   },
+   "properties": {
+    "stop_id": "node/14304587683",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14417792793",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5933215,
+     53.521117
+    ]
+   },
+   "properties": {
+    "stop_id": "node/14417792793",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14417792800",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5921297,
+     53.5213709
+    ]
+   },
+   "properties": {
+    "stop_id": "node/14417792800",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/14504354099",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5151475,
+     53.4847917
+    ]
+   },
+   "properties": {
+    "stop_id": "node/14504354099",
+    "name": "Public washroom",
+    "category": "public",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "entrance",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/1",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5042,
+     53.5625
+    ]
+   },
+   "properties": {
+    "stop_id": "added/1",
+    "name": "Kingsway Mall (approximate location)",
+    "category": "mall",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/2",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4418,
+     53.6003
+    ]
+   },
+   "properties": {
+    "stop_id": "added/2",
+    "name": "Londonderry Mall (approximate location)",
+    "category": "mall",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/4",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4586,
+     53.5162
+    ]
+   },
+   "properties": {
+    "stop_id": "added/4",
+    "name": "Bonnie Doon Shopping Centre (approximate location)",
+    "category": "mall",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/5",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5539,
+     53.5612
+    ]
+   },
+   "properties": {
+    "stop_id": "added/5",
+    "name": "Westmount Centre (approximate location)",
+    "category": "mall",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/6",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4956,
+     53.5419
+    ]
+   },
+   "properties": {
+    "stop_id": "added/6",
+    "name": "Manulife Place (approximate location)",
+    "category": "mall",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/7",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4938,
+     53.5419
+    ]
+   },
+   "properties": {
+    "stop_id": "added/7",
+    "name": "Commerce Place (approximate location)",
+    "category": "mall",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/8",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4892,
+     53.4398
+    ]
+   },
+   "properties": {
+    "stop_id": "added/8",
+    "name": "South Edmonton Common (IKEA) (approximate location)",
+    "category": "retail_anchor",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/9",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4938,
+     53.4426
+    ]
+   },
+   "properties": {
+    "stop_id": "added/9",
+    "name": "South Edmonton Common (Cineplex) (approximate location)",
+    "category": "retail_anchor",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/10",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4958,
+     53.5194
+    ]
+   },
+   "properties": {
+    "stop_id": "added/10",
+    "name": "Old Strathcona Farmers' Market (approximate location)",
+    "category": "market",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/12",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4902,
+     53.5427
+    ]
+   },
+   "properties": {
+    "stop_id": "added/12",
+    "name": "Stanley A. Milner Library (EPL) (approximate location)",
+    "category": "library",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/13",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4998,
+     53.5195
+    ]
+   },
+   "properties": {
+    "stop_id": "added/13",
+    "name": "EPL Strathcona Branch (approximate location)",
+    "category": "library",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/14",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4281,
+     53.4578
+    ]
+   },
+   "properties": {
+    "stop_id": "added/14",
+    "name": "EPL Mill Woods Branch (approximate location)",
+    "category": "library",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/17",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4979,
+     53.5469
+    ]
+   },
+   "properties": {
+    "stop_id": "added/17",
+    "name": "Rogers Place / ICE District (approximate location)",
+    "category": "venue",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/18",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4864,
+     53.5413
+    ]
+   },
+   "properties": {
+    "stop_id": "added/18",
+    "name": "Edmonton Convention Centre (approximate location)",
+    "category": "venue",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/19",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4892,
+     53.5464
+    ]
+   },
+   "properties": {
+    "stop_id": "added/19",
+    "name": "Royal Alberta Museum (approximate location)",
+    "category": "venue",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/20",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4892,
+     53.5446
+    ]
+   },
+   "properties": {
+    "stop_id": "added/20",
+    "name": "Art Gallery of Alberta (approximate location)",
+    "category": "venue",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/21",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4776,
+     53.5356
+    ]
+   },
+   "properties": {
+    "stop_id": "added/21",
+    "name": "Muttart Conservatory (approximate location)",
+    "category": "venue",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/22",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4764,
+     53.5138
+    ]
+   },
+   "properties": {
+    "stop_id": "added/22",
+    "name": "Ritchie Market (approximate location)",
+    "category": "shared_cafe_space",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/23",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5292,
+     53.5515
+    ]
+   },
+   "properties": {
+    "stop_id": "added/23",
+    "name": "Manchester Square (approximate location)",
+    "category": "shared_cafe_space",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/24",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4876,
+     53.4438
+    ]
+   },
+   "properties": {
+    "stop_id": "added/24",
+    "name": "Indigo / Chapters (South Edmonton Common) (approximate location)",
+    "category": "bookstore_cafe",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/25",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6213,
+     53.5229
+    ]
+   },
+   "properties": {
+    "stop_id": "added/25",
+    "name": "Indigo / Chapters (West Edmonton Mall) (approximate location)",
+    "category": "bookstore_cafe",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/26",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4959,
+     53.5186
+    ]
+   },
+   "properties": {
+    "stop_id": "added/26",
+    "name": "Chapters (Old Strathcona) (approximate location)",
+    "category": "bookstore_cafe",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/27",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5162,
+     53.4576
+    ]
+   },
+   "properties": {
+    "stop_id": "added/27",
+    "name": "Century Park Transit Centre (approximate location)",
+    "category": "transit",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/28",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5164,
+     53.4856
+    ]
+   },
+   "properties": {
+    "stop_id": "added/28",
+    "name": "Southgate Transit Centre (approximate location)",
+    "category": "transit",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/29",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4119,
+     53.6018
+    ]
+   },
+   "properties": {
+    "stop_id": "added/29",
+    "name": "Clareview Transit Centre (approximate location)",
+    "category": "transit",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/30",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4706,
+     53.5594
+    ]
+   },
+   "properties": {
+    "stop_id": "added/30",
+    "name": "Stadium LRT Station (approximate location)",
+    "category": "transit",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/31",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4892,
+     53.5435
+    ]
+   },
+   "properties": {
+    "stop_id": "added/31",
+    "name": "Churchill LRT Station (approximate location)",
+    "category": "transit",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/34",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4765,
+     53.5598
+    ]
+   },
+   "properties": {
+    "stop_id": "added/34",
+    "name": "Commonwealth Community Recreation Centre (approximate location)",
+    "category": "rec_centre",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/35",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4136,
+     53.6019
+    ]
+   },
+   "properties": {
+    "stop_id": "added/35",
+    "name": "Clareview Community Recreation Centre (approximate location)",
+    "category": "rec_centre",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "added/36",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5137,
+     53.5269
+    ]
+   },
+   "properties": {
+    "stop_id": "added/36",
+    "name": "Kinsmen Sports Centre (approximate location)",
+    "category": "rec_centre",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "approximate",
+    "confidence": "unverified",
+    "source": "manual"
+   }
+  }
+ ]
 }

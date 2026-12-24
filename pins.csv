@@ -1,0 +1,160 @@
+id,name,lat,lon,category,access,opening_hours,seasonal,wheelchair,coord_type,confidence,source,include,notes
+way/126176090,Columbia House,53.5003428,-113.5864341,public,,,,,building_center,unverified,osm,yes,
+way/126176110,Public washroom,53.5002963,-113.5824598,public,,,,,building_center,unverified,osm,yes,
+way/159072432,Public washroom,53.5390699,-113.5403283,public,,,,no,building_center,unverified,osm,yes,
+way/161924860,Goldbar Pavillion,53.5566906,-113.4061565,public,yes,,,yes,building_center,unverified,osm,yes,
+way/166537244,Public washroom,53.5260899,-113.5087927,public,yes,,summer,limited,building_center,unverified,osm,yes,
+node/247680361,Castle Downs Transit Centre,53.6165707,-113.5165095,transit,yes,,,yes,entrance,osm_fallback,osm,yes,
+way/303414567,Public washroom,53.562938,-113.4584766,public,,,,,building_center,unverified,osm,yes,
+way/322297576,Public washroom,53.5042684,-113.5580191,public,yes,,,,building_center,unverified,osm,yes,
+way/322297915,Public washroom,53.5098936,-113.5506275,public,yes,,,,building_center,unverified,osm,yes,
+way/322878099,Public washroom,53.5337154,-113.5367092,public,,,,,building_center,unverified,osm,yes,
+way/322922910,Public washroom (10260 Whyte Ave NW),53.5183349,-113.4946785,street_public,yes,,,yes,building_center,osm_fallback,osm,yes,
+way/322965984,Public washroom,53.5243689,-113.4970949,public,,,,,building_center,unverified,osm,yes,closed at night
+way/322966142,Public washroom,53.5293216,-113.5097569,public,,,,,building_center,unverified,osm,yes,
+way/324803234,Public washroom,53.5504855,-113.4704903,public,yes,Mo-Su 09:00-21:00,,no,building_center,unverified,osm,yes,
+way/325073637,Public washroom,53.5613185,-113.4219717,public,yes,,,yes,building_center,unverified,osm,yes,
+way/325092625,Public washroom,53.5592721,-113.3829324,public,,,,,building_center,unverified,osm,yes,
+way/326410930,The Old Mill,53.565837,-113.4526793,public,,,,yes,building_center,unverified,osm,yes,
+way/456935986,Public washroom,53.5408374,-113.4830312,public,yes,,,,building_center,unverified,osm,yes,
+way/540261753,Public washroom,53.5120256,-113.5553443,public,,,,,building_center,unverified,osm,yes,
+way/554747507,Public washroom,53.5065503,-113.6271409,public,,,,yes,building_center,unverified,osm,yes,
+node/976462175,Public washroom,53.4863656,-113.4927764,public,yes,,,yes,entrance,unverified,osm,yes,
+node/1053261218,Public washroom,53.5620074,-113.5062474,public,,,,,entrance,unverified,osm,yes,
+way/1063780703,Public washroom,53.5153096,-113.5476264,public,yes,,,limited,building_center,unverified,osm,yes,
+way/1167863301,Public washroom,53.5693534,-113.5015419,public,yes,,,yes,building_center,unverified,osm,yes,
+way/1167863302,Public washroom,53.5694019,-113.5014332,public,,,,yes,building_center,unverified,osm,yes,
+way/1211923090,Public washroom,53.5800305,-113.3743585,public,,,,,building_center,unverified,osm,yes,
+node/1811472467,Public washroom,53.5273034,-113.506911,public,,,,yes,entrance,unverified,osm,yes,
+node/2029398908,Public washroom,53.5281427,-113.5496633,public,,,,yes,entrance,unverified,osm,yes,
+node/2305292579,Public washroom,53.5273175,-113.5439936,public,,,,yes,entrance,unverified,osm,yes,
+node/2305292581,Public washroom,53.5246323,-113.544892,public,,,,yes,entrance,unverified,osm,yes,
+node/2305292584,Public washroom,53.529862,-113.5544139,public,,,,,entrance,unverified,osm,yes,
+node/2479401390,Public washroom,53.5014486,-113.5806035,public,,,,,entrance,unverified,osm,yes,
+node/3290657939,Public washroom,53.5099381,-113.5505594,public,,,,,entrance,unverified,osm,yes,
+node/3646626036,Public washroom,53.4400876,-113.6436232,public,,,,,entrance,unverified,osm,yes,
+node/5173231445,Public washroom,53.5107098,-113.5536491,public,,,,,entrance,unverified,osm,yes,
+node/5572306740,Public washroom,53.5112545,-113.5534616,public,,,,,entrance,unverified,osm,yes,
+node/5572324558,Public washroom,53.5085178,-113.5589111,public,,,,,entrance,unverified,osm,yes,
+node/5580883948,Public washroom,53.5014332,-113.5830722,public,,,,,entrance,unverified,osm,yes,
+node/5580883949,Public washroom,53.5012657,-113.5826485,public,,,,,entrance,unverified,osm,yes,
+node/5581377650,Public washroom,53.5024513,-113.580965,public,,,,,entrance,unverified,osm,yes,
+node/5581377651,Public washroom,53.5024271,-113.581654,public,,,,,entrance,unverified,osm,yes,
+node/5581377672,Public washroom,53.502955,-113.573312,public,,,,no,entrance,unverified,osm,yes,
+node/5581377673,Public washroom,53.5039963,-113.5758385,public,,,,,entrance,unverified,osm,yes,
+node/5885319484,Public washroom,53.4846991,-113.4240442,public,,,,,entrance,unverified,osm,yes,
+node/6313712376,Public washroom,53.5341831,-113.5230723,public,,,,yes,entrance,unverified,osm,yes,
+node/6389627263,Public washroom,53.5122721,-113.5546297,public,,,,,entrance,unverified,osm,yes,
+node/7013000890,Public washroom,53.5219393,-113.6216792,public,yes,,,yes,entrance,unverified,osm,yes,
+node/7785322424,Public washroom,53.5282917,-113.5215334,public,,,,,entrance,unverified,osm,yes,
+node/7785322425,Public washroom,53.5277532,-113.5218822,public,,,,yes,entrance,unverified,osm,yes,
+node/7785322426,Public washroom,53.5277139,-113.5218872,public,,,,yes,entrance,unverified,osm,yes,
+node/7785322427,Public washroom,53.5276848,-113.5218909,public,,,,yes,entrance,unverified,osm,yes,
+node/7785322428,Public washroom,53.5276901,-113.524396,public,,,,,entrance,unverified,osm,yes,
+node/7785322429,Public washroom,53.5267483,-113.5224874,public,,,,,entrance,unverified,osm,yes,
+node/7785322430,Public washroom,53.5274565,-113.5266877,public,,,,,entrance,unverified,osm,yes,
+node/7785322431,Public washroom,53.5265928,-113.5266799,public,,,,,entrance,unverified,osm,yes,
+node/7785322432,Public washroom,53.5279911,-113.5293724,public,,,,,entrance,unverified,osm,yes,
+node/7785322433,Public washroom,53.5251921,-113.5302897,public,,,,,entrance,unverified,osm,yes,
+node/7785322434,Public washroom,53.5252259,-113.5284198,public,,,,,entrance,unverified,osm,yes,
+node/7785322435,Public washroom,53.5253343,-113.5272389,public,,,,,entrance,unverified,osm,yes,
+node/7785322436,Public washroom,53.5252978,-113.527201,public,,,,,entrance,unverified,osm,yes,
+node/7785322438,Public washroom,53.5258932,-113.5248718,public,,,,,entrance,unverified,osm,yes,
+node/7785322439,Public washroom,53.5257988,-113.52462,public,,,,,entrance,unverified,osm,yes,
+node/7785322441,Public washroom,53.5246016,-113.5270786,public,,,,,entrance,unverified,osm,yes,
+node/7785322442,Public washroom,53.5241015,-113.5265944,public,,,,,entrance,unverified,osm,yes,
+node/7785322443,Public washroom,53.5240329,-113.5264438,public,,,,,entrance,unverified,osm,yes,
+node/7785322444,Public washroom,53.5232174,-113.5227163,public,,,,,entrance,unverified,osm,yes,
+node/7785322445,Public washroom,53.5234677,-113.5223353,public,,,,,entrance,unverified,osm,yes,
+node/7785322446,Public washroom,53.5239813,-113.5216025,public,,,,,entrance,unverified,osm,yes,
+node/7785322447,Public washroom,53.5239412,-113.5215889,public,,,,,entrance,unverified,osm,yes,
+node/7785322448,Public washroom,53.521968,-113.5283817,public,,,,,entrance,unverified,osm,yes,
+node/7785322449,Public washroom,53.5220182,-113.5262739,public,,,,,entrance,unverified,osm,yes,
+node/7785322450,Public washroom,53.5203991,-113.5272095,public,,,,,entrance,unverified,osm,yes,
+node/7785322451,Public washroom,53.5204484,-113.5266167,public,,,,,entrance,unverified,osm,yes,
+node/7785322452,Public washroom,53.5198177,-113.5271705,public,,,,,entrance,unverified,osm,yes,
+node/7785322453,Public washroom,53.5198022,-113.5266743,public,,,,,entrance,unverified,osm,yes,
+node/7785322454,Public washroom,53.5193602,-113.519732,public,,,,,entrance,unverified,osm,yes,
+node/7820866024,Public washroom,53.541246,-113.458955,public,,,,,entrance,unverified,osm,yes,
+node/8839859306,Public washroom,53.5217339,-113.6221491,public,,,,yes,entrance,unverified,osm,yes,
+node/8839859308,Public washroom,53.5217772,-113.6221442,public,yes,,,,entrance,unverified,osm,yes,
+node/8839859309,Public washroom,53.5219736,-113.6216758,public,yes,,,yes,entrance,unverified,osm,yes,
+node/9206404910,Public washroom,53.523664,-113.6255664,public,,,,,entrance,unverified,osm,yes,
+node/9206404916,Public washroom,53.5236654,-113.6256821,public,,,,,entrance,unverified,osm,yes,
+node/9722700280,Public washroom,53.5628812,-113.5065151,public,,,,,entrance,unverified,osm,yes,
+node/9780804745,Public washroom,53.502553,-113.5598178,public,yes,,,,entrance,unverified,osm,yes,
+node/9784329741,Public washroom,53.4804077,-113.6082566,public,,,,,entrance,unverified,osm,yes,
+node/9988952295,Public washroom,53.5549896,-113.395249,public,yes,,,,entrance,unverified,osm,yes,
+node/9988959285,Public washroom,53.5559887,-113.3870937,public,yes,,,yes,entrance,unverified,osm,yes,
+node/9988959286,Public washroom,53.5542049,-113.3889766,public,yes,,,,entrance,unverified,osm,yes,
+node/10026016028,Public washroom,53.5260978,-113.5204643,public,,,,yes,entrance,unverified,osm,yes,
+node/10085701954,Customer washroom,53.4852798,-113.5560742,public,customers,,,,entrance,unverified,osm,yes,
+node/10085701955,Customer washroom,53.4854282,-113.5544971,public,customers,,,,entrance,unverified,osm,yes,
+node/10091320242,Public washroom,53.5998654,-113.4898223,public,yes,,,yes,entrance,unverified,osm,yes,
+node/10091320323,Public washroom,53.5360873,-113.5045423,public,,,,yes,entrance,unverified,osm,yes,
+node/10139008192,Public washroom,53.5496946,-113.4649301,public,yes,,,,entrance,unverified,osm,yes,
+node/11241345946,Public washroom,53.5633999,-113.4524916,public,,,,,entrance,unverified,osm,yes,
+node/11242136258,Public washroom,53.5931384,-113.5015608,public,,,,,entrance,unverified,osm,yes,
+node/11242136259,Public washroom,53.5931826,-113.5011052,public,,,,,entrance,unverified,osm,yes,
+node/11242136260,Public washroom,53.5931642,-113.5011155,public,,,,,entrance,unverified,osm,yes,
+node/11282512675,Public washroom,53.5679998,-113.4339125,public,,,,,entrance,unverified,osm,yes,
+node/11435470055,Public washroom,53.6018798,-113.4475864,public,yes,,,,entrance,unverified,osm,yes,
+node/11435470120,Public washroom,53.601881,-113.4460263,public,yes,,,,entrance,unverified,osm,yes,
+node/11435470160,Public washroom,53.6025448,-113.4458541,public,yes,,,,entrance,unverified,osm,yes,
+node/11529946887,Public washroom,53.5470048,-113.5257905,public,,,yes,,entrance,unverified,osm,yes,
+node/11586305836,Public washroom,53.5358686,-113.4717181,public,,,,,entrance,unverified,osm,yes,
+node/11691681128,Public washroom,53.5600951,-113.4708474,public,yes,,,,entrance,unverified,osm,yes,
+node/11737473766,Wheelchair Restroom,53.5235229,-113.6256245,public,yes,,,yes,entrance,unverified,osm,yes,
+node/11737473767,Family Restoom,53.5235466,-113.6256213,public,yes,,,,entrance,unverified,osm,yes,
+node/11796135250,Public washroom,53.566785,-113.4333297,public,,,,,entrance,unverified,osm,yes,
+node/12700741892,Public washroom,53.4854506,-113.5167546,public,yes,,,yes,entrance,unverified,osm,yes,
+node/12998243568,Public washroom,53.5358196,-113.505491,public,,,,,entrance,unverified,osm,yes,
+node/13271081993,Public washroom,53.6018776,-113.4113293,public,permissive,,,limited,entrance,unverified,osm,yes,
+node/13271081994,Public washroom,53.6020099,-113.4111014,public,permissive,,,limited,entrance,unverified,osm,yes,
+node/13281500972,Public washroom,53.5707982,-113.4582765,public,permissive,,,yes,entrance,unverified,osm,yes,
+node/13295731239,Public washroom,53.5030206,-113.5288808,public,permissive,,,yes,entrance,unverified,osm,yes,
+node/13401840142,O-day'min Park Public Washroom,53.5419698,-113.5054077,park,yes,08:00-21:00,,yes,entrance,verified,osm,yes,
+node/13670436088,Beaver Hills House Park Public Washroom,53.5414226,-113.5002351,park,yes,Mo-Su 09:00-21:00,,yes,entrance,verified,osm,yes,
+node/13829499886,Public washroom,53.5716256,-113.3906722,public,yes,,,yes,entrance,unverified,osm,yes,
+node/14005359537,Public washroom,53.5705233,-113.4841075,public,,08:00-20:30,,,entrance,unverified,osm,yes,
+node/14052184660,Public washroom,53.5440586,-113.492938,public,,,,yes,entrance,unverified,osm,yes,
+node/14075189273,Public washroom,53.5464087,-113.4254756,public,yes,,,no,entrance,unverified,osm,yes,
+node/14110988562,Public washroom,53.5435025,-113.4952107,public,,,,yes,entrance,unverified,osm,yes,
+node/14123808280,Public washroom,53.4529914,-113.4696539,public,permissive,,,,entrance,unverified,osm,no,needs a door code
+node/14209932068,Public washroom,53.5684566,-113.4567743,public,,,,,entrance,unverified,osm,yes,
+node/14209932071,Public washroom,53.5684156,-113.4572279,public,,,,,entrance,unverified,osm,yes,
+node/14304587682,Public washroom,53.5272978,-113.5205009,public,,,,,entrance,unverified,osm,yes,
+node/14304587683,Public washroom,53.527366,-113.5205046,public,,,,,entrance,unverified,osm,yes,
+node/14417792793,Public washroom,53.521117,-113.5933215,public,,,,,entrance,unverified,osm,yes,
+node/14417792800,Public washroom,53.5213709,-113.5921297,public,,,,,entrance,unverified,osm,yes,
+node/14504354099,Public washroom,53.4847917,-113.5151475,public,,,,,entrance,unverified,osm,yes,
+added/1,Kingsway Mall (approximate location),53.5625,-113.5042,mall,yes,,,,approximate,unverified,manual,yes,Indoor mall with multiple public washroom areas
+added/2,Londonderry Mall (approximate location),53.6003,-113.4418,mall,yes,,,,approximate,unverified,manual,yes,Indoor mall with multiple public washroom areas
+added/4,Bonnie Doon Shopping Centre (approximate location),53.5162,-113.4586,mall,yes,,,,approximate,unverified,manual,yes,Indoor mall with public washroom areas
+added/5,Westmount Centre (approximate location),53.5612,-113.5539,mall,yes,,,,approximate,unverified,manual,yes,Indoor mall with public washroom areas
+added/6,Manulife Place (approximate location),53.5419,-113.4956,mall,yes,,,,approximate,unverified,manual,yes,Downtown pedway/mall with public washroom areas
+added/7,Commerce Place (approximate location),53.5419,-113.4938,mall,yes,,,,approximate,unverified,manual,yes,Downtown pedway/mall with public washroom areas
+added/8,South Edmonton Common (IKEA) (approximate location),53.4398,-113.4892,retail_anchor,yes,,,,approximate,unverified,manual,yes,Large retail anchor with separate public washroom area
+added/9,South Edmonton Common (Cineplex) (approximate location),53.4426,-113.4938,retail_anchor,yes,,,,approximate,unverified,manual,yes,Large venue with separate public washroom area
+added/10,Old Strathcona Farmers' Market (approximate location),53.5194,-113.4958,market,yes,,,,approximate,unverified,manual,yes,Indoor market with dedicated public washrooms
+added/12,Stanley A. Milner Library (EPL) (approximate location),53.5427,-113.4902,library,yes,,,,approximate,unverified,manual,yes,Main downtown public library with multiple washroom areas
+added/13,EPL Strathcona Branch (approximate location),53.5195,-113.4998,library,yes,,,,approximate,unverified,manual,yes,Public library branch
+added/14,EPL Mill Woods Branch (approximate location),53.4578,-113.4281,library,yes,,,,approximate,unverified,manual,yes,Public library branch
+added/17,Rogers Place / ICE District (approximate location),53.5469,-113.4979,venue,yes,,,,approximate,unverified,manual,yes,Arena and concourse with public washrooms
+added/18,Edmonton Convention Centre (approximate location),53.5413,-113.4864,venue,yes,,,,approximate,unverified,manual,yes,Convention centre with public washroom areas
+added/19,Royal Alberta Museum (approximate location),53.5464,-113.4892,venue,yes,,,,approximate,unverified,manual,yes,Museum with public washrooms
+added/20,Art Gallery of Alberta (approximate location),53.5446,-113.4892,venue,yes,,,,approximate,unverified,manual,yes,Art gallery with public washrooms
+added/21,Muttart Conservatory (approximate location),53.5356,-113.4776,venue,yes,,,,approximate,unverified,manual,yes,Conservatory lobby with public washrooms
+added/22,Ritchie Market (approximate location),53.5138,-113.4764,shared_cafe_space,yes,,,,approximate,unverified,manual,yes,"Shared multi-tenant washroom corridor serving Transcend Coffee, Biera, etc."
+added/23,Manchester Square (approximate location),53.5515,-113.5292,shared_cafe_space,yes,,,,approximate,unverified,manual,yes,Shared/dedicated washroom facilities serving shops and cafes
+added/24,Indigo / Chapters (South Edmonton Common) (approximate location),53.4438,-113.4876,bookstore_cafe,yes,,,,approximate,unverified,manual,yes,Large bookstore with attached Starbucks and separate multi-stall washroom hallway
+added/25,Indigo / Chapters (West Edmonton Mall) (approximate location),53.5229,-113.6213,bookstore_cafe,yes,,,,approximate,unverified,manual,yes,Large bookstore with attached cafe and separate washroom hallway
+added/26,Chapters (Old Strathcona) (approximate location),53.5186,-113.4959,bookstore_cafe,yes,,,,approximate,unverified,manual,yes,Large bookstore with attached Starbucks and separate washroom hallway
+added/27,Century Park Transit Centre (approximate location),53.4576,-113.5162,transit,yes,,,,approximate,unverified,manual,yes,ETS LRT station & transit centre
+added/28,Southgate Transit Centre (approximate location),53.4856,-113.5164,transit,yes,,,,approximate,unverified,manual,yes,ETS LRT station & transit centre
+added/29,Clareview Transit Centre (approximate location),53.6018,-113.4119,transit,yes,,,,approximate,unverified,manual,yes,ETS LRT station & transit centre
+added/30,Stadium LRT Station (approximate location),53.5594,-113.4706,transit,yes,,,,approximate,unverified,manual,yes,ETS LRT station
+added/31,Churchill LRT Station (approximate location),53.5435,-113.4892,transit,yes,,,,approximate,unverified,manual,yes,Downtown underground LRT pedway hub
+added/34,Commonwealth Community Recreation Centre (approximate location),53.5598,-113.4765,rec_centre,yes,,,,approximate,unverified,manual,yes,City recreation centre with lobby washrooms
+added/35,Clareview Community Recreation Centre (approximate location),53.6019,-113.4136,rec_centre,yes,,,,approximate,unverified,manual,yes,City recreation centre with lobby washrooms
+added/36,Kinsmen Sports Centre (approximate location),53.5269,-113.5137,rec_centre,yes,,,,approximate,unverified,manual,yes,City recreation centre with lobby washrooms
