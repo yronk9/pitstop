@@ -1,11 +1,7 @@
-<p align="center">
-  <img src="assets/logo.png" alt="pitstop logo" width="196">
-</p>
-
-<h1 align="center">Pitstop</h1>
+<h1 align="center">Pitstop Shortcut</h1>
 
 <p align="center">
-  <em>Find the closest open restroom and open it straight in Maps—via Scriptable.</em>
+  <em>Find the closest open restroom and open it straight in Maps via Scriptable and Shortcuts.</em>
 </p>
 
 <p align="center">
