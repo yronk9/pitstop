@@ -4,6 +4,11 @@
   <img src="https://i.imgur.com/ICQlHFE.jpeg" alt="Pitstop Shortcut preview" width="320">
 </p>
 
+<p align="center">
+  <img src="https://i.imgur.com/EJfPPBp.png" alt="Pins preview">
+</p>
+
+Locations: Edmonton
 A lightweight Scriptable tool for iOS that finds the closest open public restroom and hands the coordinates straight off to Apple Maps.
 
 ## What it does
