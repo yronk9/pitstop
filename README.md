@@ -9,6 +9,7 @@
 </p>
 
 Locations: Edmonton
+
 A lightweight Scriptable tool for iOS that finds the closest open public restroom and hands the coordinates straight off to Apple Maps.
 
 ## What it does
