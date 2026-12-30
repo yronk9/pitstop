@@ -1,1 +1,385 @@
-
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "epl/EPLMNA",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-113.48979, 53.543]
+      },
+      "properties": {
+        "stop_id": "epl/EPLMNA",
+        "name": "Stanley A. Milner Library",
+        "category": "library",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": "yes",
+        "coord_type": "building_center",
+        "confidence": "verified",
+        "source": "edmonton_open_data"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "epl/jasper_place",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-113.591441, 53.523395]
+      },
+      "properties": {
+        "stop_id": "epl/jasper_place",
+        "name": "Jasper Place Library",
+        "category": "library",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": "yes",
+        "coord_type": "building_center",
+        "confidence": "verified",
+        "source": "edmonton_open_data"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "epl/abottsfield",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-113.390449, 53.570859]
+      },
+      "properties": {
+        "stop_id": "epl/abottsfield",
+        "name": "Abottsfield-Penny McKee Library",
+        "category": "library",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": "yes",
+        "coord_type": "building_center",
+        "confidence": "verified",
+        "source": "edmonton_open_data"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "epl/capilano",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-113.432069, 53.539924]
+      },
+      "properties": {
+        "stop_id": "epl/capilano",
+        "name": "Capilano Library",
+        "category": "library",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": "yes",
+        "coord_type": "building_center",
+        "confidence": "verified",
+        "source": "edmonton_open_data"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "epl/strathcona",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-113.497019, 53.519787]
+      },
+      "properties": {
+        "stop_id": "epl/strathcona",
+        "name": "Strathcona Public Library",
+        "category": "library",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": "yes",
+        "coord_type": "building_center",
+        "confidence": "verified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grocery/superstore_137ave_ne",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-113.41154, 53.5989028]
+      },
+      "properties": {
+        "stop_id": "grocery/superstore_137ave_ne",
+        "name": "Real Canadian Superstore (4950 137 Ave NW)",
+        "category": "grocery",
+        "access": "public",
+        "opening_hours": "Mo-Su 07:00-23:00",
+        "wheelchair": "yes",
+        "coord_type": "building_center",
+        "confidence": "verified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/321178505",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-113.50985, 53.45472]
+      },
+      "properties": {
+        "stop_id": "way/321178505",
+        "name": "Safeway (2304 109 St NW)",
+        "category": "grocery",
+        "access": "public",
+        "opening_hours": "Mo-Su 07:00-23:00",
+        "wheelchair": "yes",
+        "coord_type": "building_center",
+        "confidence": "verified",
+        "source": "osm"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grocery/save_on_91st",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "grocery/save_on_91st",
+        "name": "Save-On-Foods (1120 91 St SW)",
+        "category": "grocery",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "retail/michaels_42st",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "retail/michaels_42st",
+        "name": "Michaels (13703 42nd St NW)",
+        "category": "retail_anchor",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "retail/michaels_skyview",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "retail/michaels_skyview",
+        "name": "Michaels (13640 137 Ave NW)",
+        "category": "retail_anchor",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "retail/michaels_170st",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "retail/michaels_170st",
+        "name": "Michaels (9718 170th St NW)",
+        "category": "retail_anchor",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "retail/michaels_sec",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "retail/michaels_sec",
+        "name": "Michaels (1930 99 St NW)",
+        "category": "retail_anchor",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "retail/staples_50st",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "retail/staples_50st",
+        "name": "Staples (13118 50 St NW)",
+        "category": "retail_anchor",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "retail/staples_137ave",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "retail/staples_137ave",
+        "name": "Staples (13154 137 Ave NW)",
+        "category": "retail_anchor",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "retail/staples_104ave",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "retail/staples_104ave",
+        "name": "Staples (11812 104 Ave NW)",
+        "category": "retail_anchor",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "retail/staples_101st",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "retail/staples_101st",
+        "name": "Staples (1960 101 St NW)",
+        "category": "retail_anchor",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "retail/walmart_40st",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "retail/walmart_40st",
+        "name": "Walmart Supercentre (13703 40 St NW)",
+        "category": "retail_anchor",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "retail/walmart_137ave",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "retail/walmart_137ave",
+        "name": "Walmart Supercentre (9499 137 Ave NW)",
+        "category": "retail_anchor",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "retail/walmart_127st",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "retail/walmart_127st",
+        "name": "Walmart Supercentre (16940 127 St)",
+        "category": "retail_anchor",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "retail/walmart_kingsway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": null
+      },
+      "properties": {
+        "stop_id": "retail/walmart_kingsway",
+        "name": "Walmart Supercentre (1 Kingsway NW)",
+        "category": "retail_anchor",
+        "access": "public",
+        "opening_hours": null,
+        "wheelchair": null,
+        "coord_type": "building_center",
+        "confidence": "unverified",
+        "source": "supplemental_gap_fill"
+      }
+    }
+  ]
+}
