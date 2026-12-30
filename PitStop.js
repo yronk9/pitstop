@@ -1,4 +1,4 @@
-const PINS = "https://raw.githubusercontent.com/yronk9/pitstop/main/pins.geojson";
+const PINS = "https://raw.githubusercontent.com/yronk9/pitstop/main/pins_filtered.geojson";
 
 // Download the pins; fall back to the last saved copy if offline
 const fm = FileManager.local();
