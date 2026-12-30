@@ -1,0 +1,1386 @@
+{
+   "type": "Feature",
+   "id": "way/159250051",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6285379,
+     53.6483951
+    ]
+   },
+   "properties": {
+    "stop_id": "way/159250051",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/161328165",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5913745,
+     53.5596205
+    ]
+   },
+   "properties": {
+    "stop_id": "way/161328165",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": "24/7",
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/161491945",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.468291,
+     53.6212042
+    ]
+   },
+   "properties": {
+    "stop_id": "way/161491945",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/195821541",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.318436,
+     53.560176
+    ]
+   },
+   "properties": {
+    "stop_id": "way/195821541",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/195821591",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.318857,
+     53.5601975
+    ]
+   },
+   "properties": {
+    "stop_id": "way/195821591",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/223076611",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4665127,
+     53.5926336
+    ]
+   },
+   "properties": {
+    "stop_id": "way/223076611",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/263449458",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6478406,
+     53.4962371
+    ]
+   },
+   "properties": {
+    "stop_id": "way/263449458",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/266069199",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4958153,
+     53.4871734
+    ]
+   },
+   "properties": {
+    "stop_id": "way/266069199",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": "24/7",
+    "wheelchair": "yes",
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/288064680",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.41417,
+     53.6225665
+    ]
+   },
+   "properties": {
+    "stop_id": "node/288064680",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/292012963",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.3930232,
+     53.4631952
+    ]
+   },
+   "properties": {
+    "stop_id": "way/292012963",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": "24/7",
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/295699426",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4438087,
+     53.4822588
+    ]
+   },
+   "properties": {
+    "stop_id": "way/295699426",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/301873762",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.321027,
+     53.5350175
+    ]
+   },
+   "properties": {
+    "stop_id": "way/301873762",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/303377642",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5910927,
+     53.5319886
+    ]
+   },
+   "properties": {
+    "stop_id": "way/303377642",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/312688306",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5424143,
+     53.6037012
+    ]
+   },
+   "properties": {
+    "stop_id": "way/312688306",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/320291135",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4688296,
+     53.430425
+    ]
+   },
+   "properties": {
+    "stop_id": "way/320291135",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/320291840",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4684897,
+     53.4302789
+    ]
+   },
+   "properties": {
+    "stop_id": "way/320291840",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/321196560",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4519803,
+     53.4466241
+    ]
+   },
+   "properties": {
+    "stop_id": "way/321196560",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/321202247",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4522107,
+     53.4465235
+    ]
+   },
+   "properties": {
+    "stop_id": "way/321202247",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/321696784",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5290155,
+     53.461153
+    ]
+   },
+   "properties": {
+    "stop_id": "way/321696784",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/321819665",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4929566,
+     53.4618488
+    ]
+   },
+   "properties": {
+    "stop_id": "way/321819665",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/322235562",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.394372,
+     53.480125
+    ]
+   },
+   "properties": {
+    "stop_id": "way/322235562",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": "00:00-24:00",
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/322494097",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6079387,
+     53.5199212
+    ]
+   },
+   "properties": {
+    "stop_id": "way/322494097",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/322918891",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4853701,
+     53.5183818
+    ]
+   },
+   "properties": {
+    "stop_id": "way/322918891",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/323283906",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5897213,
+     53.5515696
+    ]
+   },
+   "properties": {
+    "stop_id": "way/323283906",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/323340584",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.520655,
+     53.5517078
+    ]
+   },
+   "properties": {
+    "stop_id": "way/323340584",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/325237131",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.54061,
+     53.5699211
+    ]
+   },
+   "properties": {
+    "stop_id": "way/325237131",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/326411025",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4443067,
+     53.5699883
+    ]
+   },
+   "properties": {
+    "stop_id": "way/326411025",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/326417476",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4179886,
+     53.5700262
+    ]
+   },
+   "properties": {
+    "stop_id": "way/326417476",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": "yes",
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/326958632",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5651997,
+     53.5696847
+    ]
+   },
+   "properties": {
+    "stop_id": "way/326958632",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/326958644",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5652736,
+     53.5698573
+    ]
+   },
+   "properties": {
+    "stop_id": "way/326958644",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/372974323",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5787255,
+     53.5313893
+    ]
+   },
+   "properties": {
+    "stop_id": "node/372974323",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/478432081",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4460379,
+     53.4246069
+    ]
+   },
+   "properties": {
+    "stop_id": "way/478432081",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": "24/7",
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/478432085",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4460323,
+     53.4243561
+    ]
+   },
+   "properties": {
+    "stop_id": "way/478432085",
+    "name": "7-Eleven Gas Bar",
+    "category": "store",
+    "access": "public",
+    "opening_hours": "24/7",
+    "wheelchair": null,
+    "coord_type": "area_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/544807644",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.497656,
+     53.6293105
+    ]
+   },
+   "properties": {
+    "stop_id": "way/544807644",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/648339420",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5174742,
+     53.6337822
+    ]
+   },
+   "properties": {
+    "stop_id": "way/648339420",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "area_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/648339421",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5174225,
+     53.6340365
+    ]
+   },
+   "properties": {
+    "stop_id": "way/648339421",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/656009718",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.645032,
+     53.4850688
+    ]
+   },
+   "properties": {
+    "stop_id": "way/656009718",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/839608923",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4141905,
+     53.6228463
+    ]
+   },
+   "properties": {
+    "stop_id": "node/839608923",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/853330024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4906606,
+     53.4015621
+    ]
+   },
+   "properties": {
+    "stop_id": "way/853330024",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/913563398",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6769022,
+     53.5142964
+    ]
+   },
+   "properties": {
+    "stop_id": "way/913563398",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/944890748",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4982052,
+     53.5126077
+    ]
+   },
+   "properties": {
+    "stop_id": "node/944890748",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/976462166",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4979584,
+     53.5126077
+    ]
+   },
+   "properties": {
+    "stop_id": "node/976462166",
+    "name": "Esso",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/976462183",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4950865,
+     53.4696953
+    ]
+   },
+   "properties": {
+    "stop_id": "node/976462183",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/983576024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.438239,
+     53.5371706
+    ]
+   },
+   "properties": {
+    "stop_id": "node/983576024",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1072583013",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4603794,
+     53.6291
+    ]
+   },
+   "properties": {
+    "stop_id": "node/1072583013",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1072583027",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4603585,
+     53.629321
+    ]
+   },
+   "properties": {
+    "stop_id": "node/1072583027",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1074409915",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.540538,
+     53.5853487
+    ]
+   },
+   "properties": {
+    "stop_id": "node/1074409915",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1244241050",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.3207412,
+     53.5350355
+    ]
+   },
+   "properties": {
+    "stop_id": "way/1244241050",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1251513188",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4526307,
+     53.5723943
+    ]
+   },
+   "properties": {
+    "stop_id": "way/1251513188",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "building_center",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1572265878",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4445086,
+     53.5847192
+    ]
+   },
+   "properties": {
+    "stop_id": "node/1572265878",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1572427168",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4973727,
+     53.6292708
+    ]
+   },
+   "properties": {
+    "stop_id": "node/1572427168",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2156000044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5790564,
+     53.4840616
+    ]
+   },
+   "properties": {
+    "stop_id": "node/2156000044",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2570951420",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.492879,
+     53.6389705
+    ]
+   },
+   "properties": {
+    "stop_id": "node/2570951420",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3008646005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5925114,
+     53.6303672
+    ]
+   },
+   "properties": {
+    "stop_id": "node/3008646005",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4256901969",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4267317,
+     53.453186
+    ]
+   },
+   "properties": {
+    "stop_id": "node/4256901969",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6392056721",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5293768,
+     53.4610658
+    ]
+   },
+   "properties": {
+    "stop_id": "node/6392056721",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8394676633",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.3951464,
+     53.6072767
+    ]
+   },
+   "properties": {
+    "stop_id": "node/8394676633",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9221350196",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.690741,
+     53.5508194
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9221350196",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9724654152",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.527379,
+     53.6076704
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9724654152",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9731034770",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.49087,
+     53.6145605
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9731034770",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9735916393",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5928393,
+     53.5416518
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9735916393",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9750165040",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6282903,
+     53.6483537
+    ]
+   },
+   "properties": {
+    "stop_id": "node/9750165040",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11002396582",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.6015332,
+     53.4148869
+    ]
+   },
+   "properties": {
+    "stop_id": "node/11002396582",
+    "name": "7-Eleven",
+    "category": "store",
+    "access": "public",
+    "opening_hours": null,
+    "wheelchair": null,
+    "coord_type": "point",
+    "confidence": "unverified",
+    "source": "osm"
+   }
+  }
